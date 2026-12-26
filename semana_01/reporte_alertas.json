@@ -1,0 +1,32 @@
+{
+  "total_filas_procesadas": 5,
+  "total_alertas": 2,
+  "total_filas_corruptas": 1,
+  "alertas": [
+    {
+      "timestamp": "2026-12-26T10:05:00",
+      "sensor_id": "TEMP-02",
+      "temperatura_c": 42.8,
+      "rango_min": 15.0,
+      "rango_max": 35.0,
+      "estado": "ALTO"
+    },
+    {
+      "timestamp": "2026-12-26T10:15:00",
+      "sensor_id": "TEMP-01",
+      "temperatura_c": 11.2,
+      "rango_min": 15.0,
+      "rango_max": 35.0,
+      "estado": "BAJO"
+    }
+  ],
+  "filas_corruptas": [
+    {
+      "timestamp": "2026-12-26T10:10:00",
+      "sensor_id": "TEMP-03",
+      "temperatura_c": "ERROR",
+      "rango_min": "15.0",
+      "rango_max": "35.0"
+    }
+  ]
+}
